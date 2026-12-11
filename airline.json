@@ -44,6 +44,15 @@
                         "https://raw.githubusercontent.com/Flight730/Heathrow-Air-Livery-for-GeoFS/main/heathrow_air_737-700_4096.jpg"
                     ],
                     "credits": "Heathrow Air (lhr)"
+                },
+                {
+                    "name": "Heathrow Air Christmas Special HA196NW",
+                    "texture": [
+                        "https://www.geo-fs.com/models/aircraft/premium/737_700/normal.jpg",
+                        "https://www.geo-fs.com/models/aircraft/premium/737_700/specular.jpg",
+                        "https://raw.githubusercontent.com/Flight730/Heathrow-Air-Livery-for-GeoFS/main/heathrow_air_christmas_737-700_4096.jpg"
+                    ],
+                    "credits": "Heathrow Air (lhr)"
                 }
             ],
             "labels": [
@@ -61,6 +70,15 @@
                         "https://www.geo-fs.com/models/aircraft/premium/737_700/normal.jpg",
                         "https://www.geo-fs.com/models/aircraft/premium/737_700/specular.jpg",
                         "https://raw.githubusercontent.com/Flight730/Heathrow-Air-Livery-for-GeoFS/main/heathrow_air_737-700_4096.jpg"
+                    ],
+                    "credits": "Heathrow Air (lhr)"
+                },
+                {
+                    "name": "Heathrow Air Christmas Special HA196NW",
+                    "texture": [
+                        "https://www.geo-fs.com/models/aircraft/premium/737_700/normal.jpg",
+                        "https://www.geo-fs.com/models/aircraft/premium/737_700/specular.jpg",
+                        "https://raw.githubusercontent.com/Flight730/Heathrow-Air-Livery-for-GeoFS/main/heathrow_air_christmas_737-700_4096.jpg"
                     ],
                     "credits": "Heathrow Air (lhr)"
                 }
