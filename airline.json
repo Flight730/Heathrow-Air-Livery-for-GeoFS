@@ -270,6 +270,36 @@
             "labels": [
                 "Texture"
             ]
+        },
+        "a320": {
+            "name": "Airbus a320neo",
+            "liveries": [
+                {
+                    "name": "Heathrow Air Christmas Special",
+                    "texture": [
+                        "https://raw.githubusercontent.com/Flight730/Heathrow-Air-Livery-for-GeoFS/main/heathrow_air_christmas_a320neo_2048.jpg"
+                    ],
+                    "credits": "Heathrow Air (lhr)"
+                }
+            ],
+            "labels": [
+                "Texture"
+            ]
+        },
+        "33": {
+            "name": "Airbus a320neo",
+            "liveries": [
+                {
+                    "name": "Heathrow Air Christmas Special",
+                    "texture": [
+                        "https://raw.githubusercontent.com/Flight730/Heathrow-Air-Livery-for-GeoFS/main/heathrow_air_christmas_a320neo_2048.jpg"
+                    ],
+                    "credits": "Heathrow Air (lhr)"
+                }
+            ],
+            "labels": [
+                "Texture"
+            ]
         }
     }
 }
